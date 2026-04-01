@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="image-AEPSPSF.png">
+    <title>Accueil - A.E.P.D.S.P.S.F</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Flag_of_Europe.svg/langfr-225px-Flag_of_Europe.svg.png');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+        }
+
+        /* --------- BANDEAU CENTRÉ --------- */
+        header {
+            background: rgba(0, 50, 200, 0.85);
+            height: 120px; /* hauteur fixe pour bien centrer */
+            
+            display: flex;
+            flex-direction: column;
+            justify-content: center;   /* centre verticalement */
+            align-items: center;        /* centre horizontalement */
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.3rem;
+        }
+
+        /* --------- MENU --------- */
+        nav {
+            background: rgba(0, 40, 150, 0.85);
+            padding: 10px 0;
+            width: 100%;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            text-align: center;
+            margin: 0;
+        }
+
+        nav ul li {
+            display: inline-block;
+            margin: 0 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        /* ---- Cadres FR / EN ---- */
+        .lang-box {
+            background: rgba(0, 0, 30, 0.6);
+            padding: 25px;
+            border-radius: 10px;
+            backdrop-filter: blur(5px);
+            margin-top: 20px;
+            animation: fade 0.4s ease;
+        }
+
+        @keyframes fade {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* ---- Boutons langue ---- */
+        .lang-switcher {
+            margin: 20px auto;
+            text-align: center;
+        }
+
+        .lang-switcher button {
+            background: rgba(0, 50, 200, 0.85);
+            border: none;
+            padding: 10px 20px;
+            margin: 0 10px;
+            border-radius: 8px;
+            color: white;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        .lang-switcher button:hover {
+            background: rgba(0, 80, 255, 1);
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        h2, h3 {
+            color: #ffd700;
+        }
+
+        footer {
+            margin-top: 30px;
+            background: rgba(0, 0, 30, 0.8);
+            padding: 10px;
+            text-align: center;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <ul>
+            <li>
+                <a href="index.html">Accueil</a>
+            </li>
+            <li>
+                <a href="assembléesgénérales.html">Assemblées Générales</a>
+            </li>
+            <li>
+            <a href="article.html" class="active">Article</a>
+            </li>
+            <li>
+                <a href="manifestations.html">Manifestations</a>
+            </li>
+            <li>
+                <a href="actions.html">Nos Actions</a>
+            </li>
+            <li>
+                <a href="statuts.html">Statuts</a>
+            </li>
+            <li>
+                <a href="Pouradhérer.html">Pour adhérer</a>
+            </li>
+            <li>
+                <a href="contact.html">Contact</a>
+            </li>
+            <li>
+                <a href="mentionslegales.html">Mentions Légales et Conditions D'utilisations</a>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+   <img src="image-AEPSPSF.png" alt="Logo A.E.P.D.S.P.S.F" width="200">
+
+<h2>Bienvenue sur le site de l'A.E.P.D.S.P.S.F</h2>
+
+    <!-- BOUTONS FR/EN -->
+    <div class="lang-switcher">
+        <button onclick="showLang('fr')">🇫🇷 Français</button>
+        <button onclick="showLang('en')">🇬🇧 English</button>
+    </div>
+
+    <!-- CADRE FRANÇAIS -->
+    <div id="fr" class="lang-box">
+        <h2>Présentation (Français)</h2>
+
+        <p><strong>Association Européenne de Promotion des Droits et de Soutien de Personnes en Situation de Fragilité</strong></p>
+
+        <p>Dans un XXIème siècle où chaque pays doit lutter contre la crise, l’Usager est de plus en plus en difficulté...</p>
+
+        <h3>Notre Mission</h3>
+        <ul>
+            <li><strong>Guider :</strong> Informations, mini-guides, outils pratiques.</li>
+            <li><strong>Protéger :</strong> Veille sociale, relations avec les institutions.</li>
+            <li><strong>Accompagner :</strong> Réseaux, parrainages, lutte contre l’isolement.</li>
+            <li><strong>Défendre :</strong> Médiations, défense des droits.</li>
+        </ul>
+
+        <h3>Bureau de l’association</h3>
+        <p>Trésorière : Marie-Adrée Sadot</p>
+        <p>Secrétaire : Christine Winstrop</p>
+        <p>Secrétaire adjointe : Aline BLANCHY</p>
+    </div>
+
+    <!-- CADRE ANGLAIS -->
+    <div id="en" class="lang-box hidden">
+        <h2>Presentation (English)</h2>
+
+        <p><strong>European Association for the Promotion of Rights and Support for People in Situations of Fragility</strong></p>
+
+        <p>In the 21st century, every country faces growing social challenges...</p>
+
+        <h3>Our Mission</h3>
+        <ul>
+            <li><strong>Guide:</strong> Provide useful information and interactive tools.</li>
+            <li><strong>Protect:</strong> Social monitoring and institutional collaboration.</li>
+            <li><strong>Support:</strong> Networking and anti-isolation actions.</li>
+            <li><strong>Defend:</strong> Rights advocacy and mediation.</li>
+        </ul>
+
+        <h3>Executive Board</h3>
+        <p>Treasurer: Marie-Adrée Sadot</p>
+        <p>Secretary: Christine Winstrop</p>
+        <p>Deputy Secretary: Aline BLANCHY</p>
+    </div>
+
+</main>
+
+<footer>
+    <p>&copy; 2025 A.E.P.D.S.P.S.F – Programmée par NGUYEN Thomas.</p>
+</footer>
+
+<script>
+function showLang(lang) {
+    document.getElementById('fr').classList.add('hidden');
+    document.getElementById('en').classList.add('hidden');
+
+    document.getElementById(lang).classList.remove('hidden');
+}
+</script>
+
+</body>
+</html>
